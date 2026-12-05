@@ -1,0 +1,106 @@
+
+@import "./styles/variables.css";
+@import "tailwindcss";
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-bg);
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: 'Manrope', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  .font-editorial {
+    font-family: 'DM Serif Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Manrope', sans-serif;
+  }
+
+  .font-tech {
+    font-family: 'JetBrains Mono', monospace;
+  }
+/* }
+*,
+*::before,
+*::after {
+  font-family: "Times New Roman", Times, serif !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Dancing Script", cursive !important;
+  font-weight: 700;
+} */
+/* =================================
+   GLOBAL PORTFOLIO TYPOGRAPHY
+================================= */
+
+:root {
+  --font-body: 'Manrope', sans-serif;
+  --font-heading: 'Dancing Script', cursive;
+  --font-tech: 'JetBrains Mono', monospace;
+}
+
+/* Default font for entire website */
+html,
+body,
+#root {
+  font-family: var(--font-body);
+}
+
+/* Form controls inherit Manrope */
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+
+/* All headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading) !important;
+  font-weight: 700;
+}
+
+/* Technical labels */
+.font-tech,
+code,
+pre {
+  font-family: var(--font-tech);
+}}

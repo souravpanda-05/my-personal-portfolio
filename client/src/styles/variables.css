@@ -1,0 +1,29 @@
+
+:root {
+  
+  --color-bg: #080A08;
+  --color-surface: #111411;
+  --color-card: #171B17;
+
+  
+  --color-primary: #A3FF12;
+  --color-primary-soft: #C2FF66;
+
+  
+  --color-text: #F5F5F5;
+  --color-muted: #929A90;
+
+  
+  --color-border: rgba(255, 255, 255, 0.10);
+
+  
+  --font-main: 'Manrope', Arial, sans-serif;
+
+  
+  --container-width: 1200px;
+  --section-spacing: 120px;
+
+  
+  --radius-card: 18px;
+  --transition: 0.3s ease;
+}
