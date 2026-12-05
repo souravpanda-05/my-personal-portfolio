@@ -8,12 +8,16 @@ const db = mysql.createPool({
   password: process.env.DB_PASSWORD,
   database: process.env.DB_NAME || 'sourav_portfolio',
 
+  ssl:
+    process.env.TIDB_ENABLE_SSL === 'true'
+      ? { minVersion: 'TLSv1.2' }
+      : undefined,
+
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0,
 })
 
-// Test database connection
 export async function testDatabaseConnection() {
   let connection
 
