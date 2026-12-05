@@ -7,7 +7,7 @@ import {
   Download,
 } from 'lucide-react'
 
-import resumeUrl from '../assets/resume/sourav_kumar_panda.pdf'
+import resumeUrl from "../assets/Resume/sourav_kumar_panda.pdf";
 
 const navLinks = [
   { name: 'Home', href: '#home' },
